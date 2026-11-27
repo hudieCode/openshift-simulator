@@ -76,4 +76,4 @@ INFO  i.g.v.s.SimulationRunner - FIN de Simulacion
 
 ## About me
 Viridiana Pacheco Pérez
-https://www.linkedin.com/in/viridiana-pacheco-perez
+💼 LinkedIn: https://www.linkedin.com/in/viridiana-pacheco-perez/ 📧 Email: viridianapachecop.0625@gmail.com
