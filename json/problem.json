@@ -1,0 +1,23 @@
+{
+    "objects": {
+        "node":["node1", "node2"],
+        "pod":["pod1", "pod2", "pod3", "pod4"]
+    },
+    "init":{
+        "assigned":[
+            ["pod1", "node1"],
+            ["pod2", "node1"],
+            ["pod3", "node2"],
+            ["pod4", "node2"]
+        ],
+        "running":["pod1", "pod3"],
+        "failed": ["pod2"],
+        "bound": ["pod4"],
+        "ready": ["node1"],
+        "notReady": ["node2"]
+    },
+    "goal":{
+        "ready": ["node1"],
+        "running": ["pod1", "pod2", "pod3", "pod4"]
+    }
+}
